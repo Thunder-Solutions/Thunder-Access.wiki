@@ -73,5 +73,11 @@ addAccessibilityRules({
   }
 })
 ```
+And, like magic:
+```html
+<div id="Page">
+  <div aria-hidden="true">This darn div</div>
+</div>
+```
 
 Finally, arguably the best benefit of all is that you don't have to worry about compatibility.  This package is framework-agnostic, and it will not conflict with your existing accessible HTML.  That's because anything added directly to your markup is considered "inline" and will remain there regardless of the rules you add.  Basically, it behaves just like CSS!
