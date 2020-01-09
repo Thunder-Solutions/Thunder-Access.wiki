@@ -73,11 +73,11 @@ addAccessibilityRules({
   }
 })
 ```
-And, like magic:
+And, like magic, inspect the element in your browser to see:
 ```html
 <div id="Page">
   <div aria-hidden="true">This darn div</div>
 </div>
 ```
 
-Finally, arguably the best benefit of all is that you don't have to worry about compatibility.  This package is framework-agnostic, and it will not conflict with your existing accessible HTML.  That's because anything added directly to your markup is considered "inline" and will remain there regardless of the rules you add.  Basically, it behaves just like CSS!
+Finally, arguably the best benefit of all is that you don't have to worry about compatibility.  This package is framework-agnostic, and ought to fit right in with any component system thanks to the [root](https://github.com/jonathandewitt-dev/accessibility-layer/wiki/4.-Root) property, which allows you to scope the rules to a specific root element.  And if you have existing accessible HTML, have no fear, these rules will not interfere with it.  That's because anything added directly to your markup is considered "inline" and will take priority over the rules you add.  Basically, it behaves just like CSS!
