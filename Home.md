@@ -43,6 +43,13 @@ addAccessibilityRules({
   }
 })
 ```
+The above code will assign a click event listener to the button and output the following HTML in the browser:
+```html
+<button class="menuBtn" aria-owns="Content" aria-haspopup="true" aria-expanded="false">
+  <img class="menuIcon" href="bars.png" alt="" tabindex="-1" aria-hidden="true" /> Menu
+</button>
+```
+Read more about how to use it by reading the [documentation](https://github.com/jonathandewitt-dev/accessibility-layer/wiki/1.-Overview).
 
 ## What are the benefits?
 Up front, the most noticeable benefit is that you will no longer have a need for cluttering your template files with excessive attributes, nor your script files with common keyboard navigation functions.  All this clutter can be removed and neatly organized in a separate file altogether, so it can be easily maintained and shared across many templates.
@@ -67,4 +74,4 @@ addAccessibilityRules({
 })
 ```
 
-Finally, arguably the best benefit of all is that you don't have to worry about compatibility.  This package is framework-agnostic, and it will not conflict with your existing accessible HTML.  That's because anything added directly to your markup is considered "inline" and will remain there regardless of the rules you add.  Basically, it's just like CSS!
+Finally, arguably the best benefit of all is that you don't have to worry about compatibility.  This package is framework-agnostic, and it will not conflict with your existing accessible HTML.  That's because anything added directly to your markup is considered "inline" and will remain there regardless of the rules you add.  Basically, it behaves just like CSS!
