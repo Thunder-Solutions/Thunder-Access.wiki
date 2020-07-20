@@ -1,4 +1,4 @@
-# Accessibility Layer
+# Thunder-Access
 
 ## What is it?
 This package separates accessibility features from your scripts and templates.  Basically, it comes down to a separation of concerns, for better readability and maintainability.  Read more about the [benefits](#what-are-the-benefits) of using this package, or read on for a more thorough explanation.
@@ -49,7 +49,7 @@ The above code will assign a click event listener to the button and output the f
   <img class="menuIcon" href="bars.png" alt="" tabindex="-1" aria-hidden="true" /> Menu
 </button>
 ```
-Read more about how to use it by reading the [documentation](https://github.com/jonathandewitt-dev/accessibility-layer/wiki/1.-Overview).
+Read more about how to use it by reading the [documentation](https://github.com/Thunder-Solutions/Thunder-Access/wiki/1.-Overview).
 
 ## What are the benefits?
 Up front, the most noticeable benefit is that you will no longer have a need for cluttering your template files with excessive attributes, nor your script files with common keyboard navigation functions.  All this clutter can be removed and neatly organized in a separate file altogether, so it can be easily maintained and shared across many templates.
@@ -80,4 +80,4 @@ And, like magic, inspect the element in your browser to see:
 </div>
 ```
 
-Finally, arguably the best benefit of all is that you don't have to worry about compatibility.  This package is framework-agnostic, and ought to fit right in with any component system thanks to the [root](https://github.com/jonathandewitt-dev/accessibility-layer/wiki/4.-Root) property, which allows you to scope the rules to a specific root element.  And if you have existing accessible HTML, have no fear, these rules will not interfere with it.  That's because anything added directly to your markup is considered "inline" and will take priority over the rules you add.  Basically, it behaves just like CSS!
+Finally, arguably the best benefit of all is that you don't have to worry about compatibility.  This package is framework-agnostic, and ought to fit right in with any component system thanks to the [root](https://github.com/Thunder-Solutions/Thunder-Access/wiki/4.-Root) property, which allows you to scope the rules to a specific root element.  And if you have existing accessible HTML, have no fear, these rules will not interfere with it.  That's because anything added directly to your markup is considered "inline" and will take priority over the rules you add.  Basically, it behaves just like CSS!
