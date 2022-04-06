@@ -7,7 +7,7 @@ HTML content is machine-readable, whereas CSS styles visually present that conte
 
 ```html
 <button class="menuBtn">
-  <img class="menuIcon" href="bars.png"> Menu
+  <img class="menuIcon" src="bars.png"> Menu
 </button>
 ```
 ```js
@@ -46,7 +46,7 @@ addAccessibilityRules({
 The above code will assign a click event listener to the button and output the following HTML in the browser:
 ```html
 <button class="menuBtn" aria-owns="Content" aria-haspopup="true" aria-expanded="false">
-  <img class="menuIcon" href="bars.png" alt="" tabindex="-1" aria-hidden="true" /> Menu
+  <img class="menuIcon" src="bars.png" alt="" tabindex="-1" aria-hidden="true" /> Menu
 </button>
 ```
 Read more about how to use it by reading the [documentation](https://github.com/Thunder-Solutions/Thunder-Access/wiki/1.-Overview).
